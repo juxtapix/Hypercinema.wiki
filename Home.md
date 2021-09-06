@@ -52,7 +52,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 - In Class Work Session
 
 
-###  ----- FALL BREAK (10/12/20)
+###  ----- FALL BREAK (10/12/21)
 
 
 #### #6: Intro to Animation (10/19/21)
