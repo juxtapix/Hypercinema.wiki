@@ -45,10 +45,10 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 - Demo: Runway ML
 
 
-#### #5: Concept Sharing & Adobe Premiere (10/05/21)
+#### #5: Concept Sharing (10/05/21)
 - Discuss Readings
 - Concept Discussion
-- Demo: Intro to Video Editing w/ Adobe Premiere
+- Demo: Basics of Adobe Premiere
 - In Class Work Session
 
 
