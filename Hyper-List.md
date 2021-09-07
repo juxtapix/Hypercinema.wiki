@@ -1,7 +1,3 @@
-# Hyper-List
-
----
-
 ### Storytelling
   * Characters
   * Setting
