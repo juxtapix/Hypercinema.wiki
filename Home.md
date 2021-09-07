@@ -99,7 +99,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 
 
 #### #13: Animation and Interaction (12/07/21)
-- Basic interactions and triggers
+- Interactions and triggers
 - Mini-Lecture
 
 
