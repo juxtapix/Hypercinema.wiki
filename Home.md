@@ -124,9 +124,9 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 
 #### GRADING AND ATTENDANCE
 
-30% Participation
-60% Assignments
-10% Reading responses and other written work
+30% Participation   
+60% Assignments   
+10% Reading responses and other written work   
 
 At most two (1) unexcused absences will be tolerated without effect to your grade. Any more than two (1) unexcused absences will result in a lowering of your final grade. Two (2) late arrivals will count for one (1) absence.
 
