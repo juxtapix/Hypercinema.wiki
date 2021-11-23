@@ -95,7 +95,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 
 
 #### #12: Animating in Game Engines (11/30/21)
-- Importing assets, creating landscapes, working with objects, lighting, cameras, animation sequences
+- Importing assets, working with objects, lighting, cameras, animation sequences
 
 
 #### #13: Animation and Interaction (12/07/21)
