@@ -2,11 +2,11 @@
 
 Pedro Oliveira   
 pedro.itp(at)nyu.edu   
-[Office hours](https://itp.nyu.edu/help/in-person-help/office-hours/)   
-NYU ITP, Fall 2021   
+[Office hours](https://itp.nyu.edu/help/office-hours/)    
+NYU ITP, Fall 2022   
 
 **Tuesdays**    
-03:30 PM - 06:00 PM   
+03:20 PM - 05:50 PM   
 
 
 ## Overview
