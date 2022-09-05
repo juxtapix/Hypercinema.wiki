@@ -17,93 +17,90 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 
 ## Syllabus
 
-#### #1: Intro to Storytelling /  Sound and Space : Listening and Recording (09/07/21)
+#### #1: Intro to Storytelling /  Sound and Space : Listening and Recording (09/06/22)
 - Goals and Requirements
 - Syllabus
 - A brief intro to Storytelling
 - Introduction to Sound
 - Demo: Zoom Recorders and Microphones
-- [Assignment](https://github.com/juxtapix/Hypercinema/wiki/01.-Intro#assignment): Sound & Space *Due: 09/21/21 Class 3*
+- [Assignment](https://github.com/juxtapix/Hypercinema/wiki/01.-Intro#assignment): Sound & Space *Due: Class 3*
 
 
-#### #2: Sound and Space : Editing and Manipulation (09/14/21)
+#### #2: Sound and Space : Editing and Manipulation (09/13/22)
 - Discuss Readings
 - Lecture / Discussion: Sound Art
 - Demo: Introduction to sound manipulation and editing
 
 
-#### #3: Critique and Intro to Synthetic Media (09/21/21)
+#### #3: Critique and Intro to Synthetic Media (09/20/22)
 - How to critique
 - In class critique for sound assignments
 - Lecture / Discussion: Intro to Synthetic Media
-- Assignment: Synthetic Media *Due: 10/19/21 Class 6*
+- Assignment: Synthetic Media *Due: Class 6*
 
 
-#### #4: Synthetic Media & Runway ML (09/28/21)
+#### #4: Synthetic Media & Runway ML (09/27/22)
 - Discuss readings & blog post
 - Lecture / Discussion: Synthetic Media ~ Art and Commercial Projects
 - Demo: Runway ML
 
 
-#### #5: Concept Sharing (10/05/21)
+#### #5: Concept Sharing (10/04/22)
 - Discuss Readings
 - Concept Discussion
 - Demo: Basics of Adobe Premiere
 - In Class Work Session
 
 
-###  ----- FALL BREAK (10/12/21)
-
-
-#### #6: Intro to Animation (10/19/21)
+#### #6: Intro to Animation (10/18/22)
 - Review / Critique / Discuss Synthetic Video Projects
 - Lecture:
   - A brief history of  sequential art
   - Introduction to stop motion animation
 - Demo: StopMotionStudio
-- Mini Assignment: Stop Motion *Due: 10/26/21 Class 7*
+- Mini Assignment: Stop Motion *Due: Class 7*
 
 
-#### #7: Animation + Motion (10/26/21)
+#### #7: Animation + Motion (10/25/22)
 - Critique / review stop motion animations
 - Lecture / Discussion: The Twelve Principles of Animation
 - Demo: Introduction to After Effects
 - Assignment: Motion *Due: 11/16/21 Class 10*
 
 
-#### #8: Intro to motion graphics (11/02/21)
+#### #8: Intro to motion graphics (11/01/22)
 - Discuss Storyboards / Assets
 - Demo: More After Effects
 
 
-#### #9: Intro to Augmented Reality (11/09/21)
+#### #9: Intro to Augmented Reality (11/08/22)
 - Intro to AR tools
 
 
-#### #10: Critique & Intro to Game Engines (11/16/21)
+#### #10: Critique & Intro to Game Engines (11/15/22)
 - Show AR overlay project
 - Lecture: Examples of storytelling projects created in game engines
 
 
 
-#### #11: Intro to Real Time Storytelling in Game Engines (11/23/21)
+#### #11: Intro to Real Time Storytelling in Game Engines (11/22/22)
 - Demo: Introduction to Unity
   - working with primitives, cameras, the 3D workspace
 - Introduction to the Cornell Box
-- Assignment: Cornell Box *Due: 12/14/20 Class 14*
+- Assignment: Cornell Box *Due: Class 14*
 
 
 
-#### #12: Animating in Game Engines (11/30/21)
+#### #12: Animating in Game Engines (11/29/22)
 - Importing assets, working with objects, lighting, cameras, animation sequences
 
 
-#### #13: Animation and Interaction (12/07/21)
+#### #13: Animation and Interaction (12/06/22)
 - Interactions and triggers
 - Mini-Lecture
 
 
-#### #14: Final Presentation (12/14/21)
+#### #14: Final Presentation (12/13/22)
 - Final Presentation and Critique
 
 
