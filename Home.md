@@ -52,7 +52,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 - In Class Work Session
 
 
-#### #6: Intro to Animation (10/18/22)
+#### #6: Intro to Animation (10/18/22) 
 - Review / Critique / Discuss Synthetic Video Projects
 - Lecture:
   - A brief history of  sequential art
@@ -61,7 +61,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 - Mini Assignment: Stop Motion *Due: Class 7*
 
 
-#### #7: Animation + Motion (10/25/22)
+#### #7: Animation + Motion (10/25/22) :warning:
 - Critique / review stop motion animations
 - Lecture / Discussion: The Twelve Principles of Animation
 - Demo: Introduction to After Effects
