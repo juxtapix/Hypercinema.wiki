@@ -65,7 +65,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 - Critique / review stop motion animations
 - Lecture / Discussion: The Twelve Principles of Animation
 - Demo: Introduction to After Effects
-- Assignment: Motion *Due: 11/16/21 Class 10*
+- Assignment: Motion *Due: Class 10*
 
 
 #### #8: Intro to motion graphics (11/01/22)
