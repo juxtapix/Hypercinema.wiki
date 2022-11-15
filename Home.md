@@ -125,7 +125,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 60% Assignments   
 10% Reading responses and other written work   
 
-At most two (1) unexcused absences will be tolerated without effect to your grade. Any more than two (1) unexcused absences will result in a lowering of your final grade. Two (2) late arrivals will count for one (1) absence.
+At most two (2) unexcused absences will be tolerated without effect to your grade. Any more than two (2) unexcused absences will result in a lowering of your final grade. Two (2) late arrivals will count for one (1) absence.
 
 Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-policies/pass-fail) which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
