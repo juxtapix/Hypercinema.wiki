@@ -23,7 +23,7 @@ Storytelling is a powerful method of communicating messages and engaging an audi
 - A brief intro to Storytelling
 - Introduction to Sound
 - Demo: Zoom Recorders and Microphones
-- [Assignment](https://github.com/juxtapix/Hypercinema/wiki/01.-Intro#assignment): Sound & Space *Due: Class 3*
+- Assignment: Sound & Space *Due: Class 3*
 
 
 #### #2: Sound and Space : Editing and Manipulation (09/13/22)
